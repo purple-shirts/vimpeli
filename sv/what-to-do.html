@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Att göra i Vimpeli</title>
+    <meta name="description" content="Att göra i Vimpeli: finsk boll på Saarikenttä, den runda kyrkan, Lakeaharju, Lappajärvi och ställen att bo och äta på." />
+    <link rel="alternate" hreflang="en" href="../what-to-do.html" />
+    <link rel="alternate" hreflang="fi" href="../fi/what-to-do.html" />
+    <link rel="alternate" hreflang="sv" href="../sv/what-to-do.html" />
+    <link rel="alternate" hreflang="de" href="../de/what-to-do.html" />
+    <link rel="alternate" hreflang="fr" href="../fr/what-to-do.html" />
+    <link rel="alternate" hreflang="ja" href="../ja/what-to-do.html" />
+    <link rel="stylesheet" href="../style.css" />
+    <script defer src="../script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Hoppa till innehållet</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html">visit <b>vimpeli</b></a>
+      <nav class="main-nav" aria-label="Huvudmeny">
+        <a href="index.html">Start</a>
+        <a href="what-to-do.html" aria-current="page">Att göra</a>
+        <a href="getting-here.html">Hitta hit</a>
+      </nav>
+      <details class="lang-menu">
+        <summary aria-label="Språk: Svenska">SE</summary>
+        <ul>
+          <li><a href="../what-to-do.html" lang="en" hreflang="en"><b>EN</b> English</a></li>
+          <li><a href="../fi/what-to-do.html" lang="fi" hreflang="fi"><b>FI</b> Suomi</a></li>
+          <li><a href="../sv/what-to-do.html" lang="sv" hreflang="sv" aria-current="true"><b>SE</b> Svenska</a></li>
+          <li><a href="../de/what-to-do.html" lang="de" hreflang="de"><b>DE</b> Deutsch</a></li>
+          <li><a href="../fr/what-to-do.html" lang="fr" hreflang="fr"><b>FR</b> Français</a></li>
+          <li><a href="../ja/what-to-do.html" lang="ja" hreflang="ja"><b>JP</b> 日本語</a></li>
+        </ul>
+      </details>
+    </header>
+
+    <main id="main">
+      <section class="section">
+        <h1>Vem kan du vara här?</h1>
+        <p class="lede">Ta en promenad i Vimpeli och se vad du hittar.</p>
+
+        <div class="town" id="town" data-found="Hittade platser: {n} av {total}" data-mark="Markera som upptäckt" data-marked="Upptäckt">
+          <div class="town-head">
+            <h2><span lang="fi">Tervetuloa kotiin.</span> Välkommen hem.</h2>
+            <p id="found-count" aria-live="polite">Hittade platser: 1 av 6</p>
+          </div>
+          <div class="town-stage">
+            <svg class="town-map" viewBox="0 0 600 450" role="img" aria-label="Illustrerad karta över Vimpeli, inte skalenlig">
+              <defs>
+                <g id="house">
+                  <path d="M0 0L45 -24L85 -2L40 23Z" fill="#003359" />
+                  <path d="M0 0L40 23V62L0 39Z" fill="#b31200" />
+                  <path d="M40 23L85 -2V37L40 62Z" fill="#8d1007" />
+                  <path d="M11 16L26 24V38L11 30Z" fill="#ffffff" />
+                </g>
+                <g id="tree">
+                  <path d="M0 -45L-12 0L0 5L12 0Z" fill="#517b6c" />
+                  <path d="M0 -45L0 5L12 0Z" fill="#315b53" />
+                </g>
+              </defs>
+              <!-- ground, lake and river -->
+              <path d="M20 245L300 83L580 245L300 407Z" fill="#d8dfc6" />
+              <path d="M20 245L300 407V430L20 268Z" fill="#8b9f86" />
+              <path d="M300 407L580 245V268L300 430Z" fill="#718b79" />
+              <path d="M20 245L145 173L185 196L170 240L205 270L165 329Z" fill="#9ccce3" />
+              <path d="M160 242 Q210 210 250 225 T315 205 Q350 200 375 240 T455 270 Q485 260 520 280" fill="none" stroke="#9ccce3" stroke-width="24" />
+              <path d="M320 220 Q300 255 350 275 Q390 285 400 250" fill="none" stroke="#9ccce3" stroke-width="12" />
+              <!-- roads -->
+              <path d="M50 261L83 280L363 118L330 99Z M151 169L180 152L460 314L431 331Z" fill="#ffffff" />
+              <!-- Saarikenttä -->
+              <path d="M330 220L390 247L350 270L310 242Z" fill="#b31200" />
+              <path d="M325 242L350 228L378 247L350 262Z" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 4" />
+              <path d="M315 220L345 205L355 210L325 225Z" fill="#003359" />
+              <path d="M315 220L345 205V218L315 233Z" fill="#ffffff" />
+              <!-- houses -->
+              <use href="#house" transform="translate(213 260) scale(.8)" />
+              <use href="#house" transform="translate(300 310) scale(.8)" />
+              <use href="#house" transform="translate(330 240) scale(.8)" />
+              <use href="#house" transform="translate(235 145) scale(.8)" />
+              <use href="#house" transform="translate(150 305) scale(.8)" />
+              <!-- round church -->
+              <g transform="translate(260 135)">
+                <path d="M-38 0L-25 -23L0 -31L25 -23L38 0V50L25 65L0 72L-25 65L-38 50Z" fill="#ffffff" />
+                <path d="M-38 0L-25 -23L0 -63L25 -23L38 0L25 13L0 20L-25 13Z" fill="#003359" />
+                <path d="M0 -63V-84" stroke="#003359" stroke-width="5" />
+                <path d="M-25 13V65M0 20V72M25 13V65" stroke="#003359" opacity=".3" />
+              </g>
+              <path d="M440 245L480 183L520 245L480 268Z" fill="#517b6c" />
+              <!-- trees -->
+              <use href="#tree" x="65" y="245" />
+              <use href="#tree" x="106" y="299" />
+              <use href="#tree" x="280" y="377" />
+              <use href="#tree" x="401" y="293" />
+              <use href="#tree" x="513" y="262" />
+              <use href="#tree" x="465" y="278" />
+              <use href="#tree" x="190" y="160" />
+              <use href="#tree" x="287" y="125" />
+              <use href="#tree" x="420" y="183" />
+              <use href="#tree" x="240" y="343" />
+              <!-- pins are drawn by script.js from the place list below -->
+              <g id="pins"></g>
+              <g id="walker">
+                <ellipse rx="11" ry="5" fill="#003359" opacity=".3" />
+                <path d="M-6 -11V0M6 -11V0" stroke="#003359" stroke-width="5" />
+                <rect x="-9" y="-29" width="18" height="22" rx="6" fill="#b31200" stroke="#ffffff" />
+                <circle cy="-37" r="9" fill="#ffffff" stroke="#003359" stroke-width="2" />
+              </g>
+            </svg>
+            <div class="town-place" aria-live="polite">
+              <h3 id="place-name">Hem</h3>
+              <p id="place-title">Ditt besök börjar här.</p>
+              <p id="place-text">Välj en plats eller gå runt i den illustrerade byn.</p>
+              <button type="button" class="button" id="mark-found">Upptäckt</button>
+            </div>
+          </div>
+          <div class="town-controls">
+            <div class="pad" role="group" aria-label="Gå">
+              <button type="button" data-step="left" aria-label="Gå åt vänster">←</button>
+              <button type="button" data-step="up" aria-label="Gå uppåt">↑</button>
+              <button type="button" data-step="down" aria-label="Gå nedåt">↓</button>
+              <button type="button" data-step="right" aria-label="Gå åt höger">→</button>
+            </div>
+            <p>Gå med piltangenterna eller W, A, S och D. Välj en plats för att gå direkt dit.</p>
+            <button type="button" class="button" id="look-around">Se dig omkring</button>
+          </div>
+          <ol class="town-places">
+              <li>
+                <button type="button" data-x="300" data-y="340" data-title="Ditt besök börjar här." data-text="Välj en plats eller gå runt i den illustrerade byn.">Hem</button>
+              </li>
+              <li>
+                <button type="button" data-x="345" data-y="245" data-title="Se en match i finsk boll." data-text="Se Vimpelin Veto spela finsk boll på en ö i Savonjoki.">Saarikenttä</button>
+              </li>
+              <li>
+                <button type="button" data-x="260" data-y="205" data-title="Lite lokal historia." data-text="Se den runda träkyrkan.">Runda kyrkan</button>
+              </li>
+              <li>
+                <button type="button" data-x="225" data-y="295" data-title="Lär känna spelet." data-text="Upptäck den finska bollens historia. Kontrollera aktuella öppettider.">Pesäpallomuseet</button>
+              </li>
+              <li>
+                <button type="button" data-x="105" data-y="245" data-title="En eftermiddag utan brådska." data-text="Tillbringa tid vid en sjö som formades av ett uråldrigt meteoritnedslag.">Lappajärvi</button>
+              </li>
+              <li>
+                <button type="button" data-x="205" data-y="335" data-title="Se saker på ett nytt sätt." data-text="Upptäck landskapet längs kraterkanten.">Lakeaharju</button>
+              </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="band festival">
+        <div class="festival-photos">
+          <img src="../assets/festival2.webp" alt="Festivalpublik" loading="lazy" />
+          <img src="../assets/festival1.webp" alt="Familjer på festivalen" loading="lazy" />
+        </div>
+        <div>
+          <h2>Kom till Saarikenttä-festivalen i juli!</h2>
+          <p>Det är ett av årets största evenemang hos oss. Kom till Vimpeli för livemusik med finska artister och en sommarkväll med lokalbefolkningen.</p>
+          <p class="actions">
+            <a class="button" href="https://www.facebook.com/saarikenttafestivaali/">Se programmet och köp biljetter</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="things-to-do">
+        <h2>Att göra i Vimpeli</h2>
+        <div class="things">
+          <article>
+            <img src="../assets/baseball.webp" alt="Saarikenttä och finsk boll" loading="lazy" />
+            <h3>Saarikenttä och finsk boll</h3>
+            <p>Se finsk boll på en ö i Savonjoki.</p>
+          </article>
+          <article>
+            <img src="../assets/church.webp" alt="Runda kyrkan och centrum" loading="lazy" />
+            <h3>Runda kyrkan och centrum</h3>
+            <p>Besök den runda träkyrkan, byggd 1807.</p>
+          </article>
+          <article>
+            <img src="../assets/lake1.webp" alt="Spång av trä vid Lakeaharju med utsikt över Lappajärvi" loading="lazy" />
+            <h3>Lakeaharju och kraterlandskapet</h3>
+            <p>Utforska kraterkanten och utsikten över Lappajärvi.</p>
+            <p class="actions">
+              <a class="link" href="https://www.skiresort.com/en/ski-holiday-in/vimpeli-4958/">Hitta skidåkning i Vimpeli</a>
+              <a class="link" href="https://visitarcticcoast.fi/destinations/lappajarvi/">Utforska kratersjöregionen</a>
+            </p>
+          </article>
+          <article>
+            <img src="../assets/lake2.webp" alt="Kajakpaddlare gör sig redo att ge sig ut från en sandstrand" loading="lazy" />
+            <h3>Friluftsliv</h3>
+            <p>Paddla, campa eller åk skidor, beroende på årstid.</p>
+            <p class="actions">
+              <a class="link" href="https://visitarcticcoast.fi/destinations/lappajarvi/">Hitta friluftsaktiviteter i regionen</a>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="stay-and-eat">
+        <h2>Boende och mat</h2>
+
+        <div class="practical">
+          <div class="photo-links">
+            <a href="https://www.airbnb.com/rooms/809115909887612097"><img src="../assets/villa.webp" alt="" loading="lazy" />Villa vid sjön</a>
+            <a href="https://www.airbnb.com/rooms/1647009065983288633"><img src="../assets/red-house.webp" alt="" loading="lazy" />Rött hus</a>
+          </div>
+          <div>
+            <h3>Var du kan bo</h3>
+            <p>Bo i Vimpeli nära centrum och Saarikenttä, eller hitta boende runt Lappajärvi.</p>
+            <ul class="link-list">
+              <li><a href="https://www.airbnb.com/s/Vimpeli--Finland/homes">Hitta boende på Airbnb</a></li>
+              <li><a href="https://vimpeli.fi/matkailu/majoitus">Kommunens boendeförteckning</a></li>
+              <li><a href="https://www.google.com/travel/hotels?q=Vimpeli%20Finland">Sök på Google Hotels</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="practical">
+          <div class="photo-links three">
+            <a href="https://www.google.com/maps/search/Grilli+Pizzeria+Kir-Si+Vimpeli"><img src="../assets/burger.webp" alt="" loading="lazy" />Grilli Pizzeria Kir-Si</a>
+            <a href="https://www.google.com/maps/search/Nelimarkan+Leipomo+Vimpeli"><img src="../assets/bakery.webp" alt="" loading="lazy" />Nelimarkan Leipomo Oy</a>
+            <a href="https://www.google.com/maps/search/MY-Linda+Pizzeria+Kebab+Vimpeli"><img src="../assets/pizza.webp" alt="" loading="lazy" />MY-Linda Pizzeria Kebab</a>
+          </div>
+          <div>
+            <h3>Var du kan äta och handla</h3>
+            <p>Hitta restauranger och matbutiker i byn. Kontrollera öppettiderna innan du går, särskilt på vintern och på söndagar.</p>
+            <ul class="link-list">
+              <li><a href="https://www.google.com/maps/search/?api=1&amp;query=restaurants%20Vimpeli%20Finland">Hitta restauranger på Google Maps</a></li>
+              <li><a href="https://www.vimpeli.fi/matkailu/vimpeli-abc#:~:text=Ravintolat">Kommunens restaurangförteckning</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="actions">
+          <a class="button" href="https://vimpeli.fi/">Besök kommunens webbplats</a>
+          <a class="link" href="https://www.tripadvisor.com/Tourism-g19450107-Vimpeli_Southern_Ostrobothnia-Vacations.html">Se Vimpeli på Tripadvisor</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="index.html">visit <b>vimpeli</b></a>
+      <nav aria-label="Sidfot">
+        <a href="what-to-do.html">Att göra</a>
+        <a href="getting-here.html">Hitta hit</a>
+        <a href="https://vimpeli.fi/">Vimpeli kommun</a>
+      </nav>
+      <p class="credits">Foton: Ronan Browne för Yle (Saarikenttä), Aisapari ry (paddling), <a href="https://unsplash.com/@northernpagan">Raimo Lantelankallio</a>, Jaakko Kemppainen, Ethan Hu och Harri P på Unsplash. Kartdata: Natural Earth och OpenStreetMaps bidragsgivare.</p>
+      <p class="credits">Det här är en prototyp från University of Michigans program Urban Technology. Kommunen måste godkänna allt innehåll och alla bildkrediter före lanseringen.</p>
+    </footer>
+  </body>
+</html>

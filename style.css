@@ -1,0 +1,899 @@
+/* Visit Vimpeli
+   One stylesheet for every page. Colours and sizes live in the variables
+   below, so most changes only need an edit here. */
+
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600;700&display=swap");
+
+:root {
+  /* Colours */
+  --brand: #0064b0;
+  --ink: #003359;
+  --text: #1c2b36;
+  --muted: #4a5b67;
+  --action: #b31200;
+  --action-hover: #8f0e00;
+  --action-active: #710b00;
+  --surface: #edf3f4;
+  --border: #b8c8d0;
+  --page: #ffffff;
+
+  /* Type */
+  --font-body: "Satoshi", system-ui, sans-serif;
+  --font-head: "Hanken Grotesk", system-ui, sans-serif;
+  --size-small: 0.9375rem; /* 15px */
+  --size-body: 1.125rem; /* 18px */
+  --size-lede: 1.375rem; /* 22px */
+  --size-h3: 1.5rem; /* 24px */
+  --size-h2: clamp(1.875rem, 1.4rem + 1.6vw, 2.5rem);
+  --size-h1: clamp(2.5rem, 1.6rem + 3.6vw, 4.25rem);
+
+  /* Space */
+  --gap: 1.5rem;
+  --section: clamp(4rem, 3rem + 4vw, 7rem);
+  --width: 72rem;
+  --radius: 6px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  line-height: 1.6;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5em;
+  color: var(--ink);
+  font-family: var(--font-head);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: var(--size-h1);
+  font-weight: 700;
+}
+
+h2 {
+  font-size: var(--size-h2);
+  font-weight: 700;
+}
+
+h3 {
+  font-size: var(--size-h3);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+p {
+  margin: 0 0 1em;
+  max-width: 38em;
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+a {
+  color: var(--brand);
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+}
+
+.lede {
+  font-size: var(--size-lede);
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.note {
+  font-size: var(--size-small);
+  color: var(--muted);
+}
+
+/* ---------- Buttons and links ---------- */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0.7rem 1.4rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--action);
+  color: #ffffff;
+  font: 600 1rem/1.2 var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--action-hover);
+  color: #ffffff;
+}
+
+.button:active {
+  background: var(--action-active);
+}
+
+.link {
+  font-weight: 600;
+}
+
+.link-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link-list li + li {
+  margin-top: 0.4rem;
+}
+
+/* ---------- Header and footer ---------- */
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  padding: 0.6rem 1rem;
+  background: var(--ink);
+  color: #ffffff;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.skip-link:hover {
+  color: #ffffff;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  max-width: var(--width);
+  margin: 0 auto;
+  padding: 1.25rem var(--gap);
+}
+
+.wordmark {
+  color: var(--ink);
+  font: 500 1.5rem/1 var(--font-head);
+  text-decoration: none;
+}
+
+.wordmark b {
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.site-header .main-nav {
+  display: flex;
+  margin-left: auto;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+}
+
+.site-header .main-nav a {
+  padding: 0.5rem 0;
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.site-header .main-nav a:hover,
+.site-header .main-nav a[aria-current="page"] {
+  color: var(--brand);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.site-footer {
+  margin-top: var(--section);
+  padding: 3rem var(--gap) 2.5rem;
+  background: var(--ink);
+  color: #dbe6ec;
+}
+
+.site-footer > * {
+  max-width: var(--width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.site-footer .wordmark {
+  display: block;
+}
+
+.site-footer .wordmark,
+.site-footer .wordmark b {
+  color: #ffffff;
+}
+
+.site-footer a {
+  color: #ffffff;
+}
+
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin: 1.5rem auto;
+}
+
+.credits {
+  font-size: var(--size-small);
+}
+
+/* Language menu, top right */
+.lang-menu {
+  position: relative;
+}
+
+.lang-menu summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.5rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.lang-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.lang-menu summary::after {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-0.15rem) rotate(45deg);
+}
+
+.lang-menu[open] summary::after {
+  transform: translateY(0.1rem) rotate(-135deg);
+}
+
+.lang-menu ul {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.35rem);
+  z-index: 20;
+  min-width: 11rem;
+  margin: 0;
+  padding: 0.35rem 0;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgb(0 51 89 / 0.12);
+}
+
+.lang-menu a {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.lang-menu a b {
+  width: 1.75rem;
+}
+
+.lang-menu a:hover {
+  background: var(--surface);
+}
+
+.lang-menu a[aria-current="true"] {
+  color: var(--brand);
+  font-weight: 700;
+}
+
+/* Japanese pages: Satoshi has no Japanese characters */
+:lang(ja) {
+  --font-body: "Satoshi", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+  --font-head: "Hanken Grotesk", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+  line-break: strict;
+}
+
+/* ---------- Page sections ---------- */
+
+main > section {
+  max-width: var(--width);
+  margin: var(--section) auto 0;
+  padding: 0 var(--gap);
+}
+
+main > section:first-child {
+  margin-top: 1rem;
+}
+
+/* A full-width tinted band */
+main > .band {
+  max-width: none;
+  padding: var(--section) max(var(--gap), calc((100% - var(--width)) / 2 + var(--gap)));
+  background: var(--surface);
+}
+
+/* Text beside a photo */
+.split,
+.page-head {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.split img,
+.page-head img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+@media (min-width: 52rem) {
+  .split,
+  .page-head {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+}
+
+/* ---------- Home ---------- */
+
+.hero {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.hero-text p {
+  font-size: var(--size-lede);
+  line-height: 1.45;
+}
+
+.hero h1 span {
+  display: block;
+  color: var(--brand);
+}
+
+@media (min-width: 60rem) {
+  .hero {
+    grid-template-columns: 5fr 6fr;
+    gap: 4rem;
+  }
+
+  .hero-text {
+    order: -1;
+  }
+
+  .hero-photo {
+    aspect-ratio: 1;
+  }
+}
+
+.reels {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: var(--gap);
+  margin-top: 2rem;
+}
+
+.reel {
+  margin: 0;
+}
+
+.reel .instagram-media {
+  min-width: 0 !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+.reel figcaption {
+  margin-top: 0.5rem;
+  font-size: var(--size-small);
+}
+
+/* ---------- Getting here ---------- */
+
+.journey {
+  display: grid;
+  gap: 2.5rem;
+}
+
+@media (min-width: 56rem) {
+  .journey {
+    grid-template-columns: 5fr 6fr;
+    gap: 4rem;
+    align-items: start;
+  }
+}
+
+.journey-map {
+  min-height: 24rem;
+  padding: 1rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.journey-map .leaflet-container {
+  height: 32rem;
+  font: inherit;
+}
+
+/* The drawn map, shown when the live map cannot load */
+.route-map {
+  width: 100%;
+  height: auto;
+}
+
+.route-map .land {
+  fill: #ffffff;
+  stroke: var(--border);
+  stroke-width: 1;
+}
+
+.route-map .country {
+  fill: var(--muted);
+  font: 500 14px var(--font-body);
+}
+
+.route-map .route {
+  fill: none;
+  stroke: var(--action);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+}
+
+.route-map .city {
+  fill: var(--ink);
+}
+
+.route-map .city-name,
+.route-map .home-name {
+  fill: var(--ink);
+  font: 600 15px var(--font-body);
+}
+
+.journey[data-route="helsinki"] .route[data-route="helsinki"],
+.journey[data-route="tampere"] .route[data-route="tampere"],
+.journey[data-route="seinajoki"] .route[data-route="seinajoki"] {
+  opacity: 1;
+}
+
+.journey[data-route="helsinki"] .city[data-route="helsinki"],
+.journey[data-route="tampere"] .city[data-route="tampere"],
+.journey[data-route="seinajoki"] .city[data-route="seinajoki"] {
+  fill: var(--action);
+}
+
+/* Live map pins */
+.map-pin {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 1rem;
+  border: 2px solid #ffffff;
+}
+
+.map-pin.home {
+  background: var(--action);
+}
+
+.map-label {
+  padding: 0.15rem 0.5rem;
+  border-radius: 3px;
+  background: #ffffff;
+  color: var(--ink);
+  font: 600 14px var(--font-body);
+  white-space: nowrap;
+}
+
+.muted-tiles {
+  filter: saturate(0.4);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.tabs button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #ffffff;
+  color: var(--ink);
+  font: 600 1rem var(--font-body);
+  cursor: pointer;
+}
+
+.tabs button:hover {
+  border-color: var(--brand);
+}
+
+.tabs button[aria-selected="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.distance {
+  font-size: var(--size-lede);
+}
+
+.options {
+  margin: 0 0 1.5rem;
+}
+
+.options div {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.options dt {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.options dd {
+  margin: 0;
+}
+
+/* ---------- What to do: the town walk ---------- */
+
+.town {
+  margin-top: 2rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.town-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 2rem;
+}
+
+.town-head h2 {
+  font-size: var(--size-h3);
+}
+
+.town-head p {
+  margin: 0;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.town-stage {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+@media (min-width: 56rem) {
+  .town-stage {
+    grid-template-columns: 3fr 2fr;
+    gap: 2.5rem;
+  }
+}
+
+.town-map {
+  width: 100%;
+  height: auto;
+}
+
+.town-map .pin {
+  cursor: pointer;
+}
+
+.town-map .pin circle {
+  fill: var(--ink);
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.town-map .pin text {
+  fill: #ffffff;
+  font: 700 13px var(--font-body);
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+}
+
+.town-map .pin.found circle {
+  fill: var(--brand);
+}
+
+.town-map .pin.current circle {
+  fill: var(--action);
+}
+
+.town-map .pin:focus-visible circle {
+  stroke: var(--action);
+  stroke-width: 4;
+}
+
+#walker {
+  transition: transform 0.15s ease-out;
+}
+
+.town-place h3 {
+  margin-bottom: 0.25rem;
+}
+
+#place-title {
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.town-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.town-controls p {
+  margin: 0;
+  font-size: var(--size-small);
+  color: var(--muted);
+}
+
+.pad {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.pad button {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.town-places {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.town-places button {
+  min-height: 2.75rem;
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--ink);
+  font: 500 1rem var(--font-body);
+  cursor: pointer;
+}
+
+.town-places button[aria-pressed="true"] {
+  border-color: var(--action);
+  color: var(--action);
+  font-weight: 700;
+}
+
+/* ---------- What to do: everything else ---------- */
+
+.festival {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.festival-photos {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 0.75rem;
+}
+
+.festival-photos img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+@media (min-width: 52rem) {
+  .festival {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+}
+
+.things {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 3rem var(--gap);
+  margin-top: 2rem;
+}
+
+.things img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+
+.things .actions {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+  margin-top: 0;
+}
+
+.practical {
+  display: grid;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+@media (min-width: 52rem) {
+  .practical {
+    grid-template-columns: 3fr 2fr;
+    gap: 4rem;
+    align-items: start;
+  }
+}
+
+.photo-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--gap);
+}
+
+.photo-links.three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.photo-links a {
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.photo-links a:hover {
+  color: var(--brand);
+  text-decoration: underline;
+}
+
+.photo-links img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 34rem) {
+  .photo-links.three {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .options div {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
+.button:disabled {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  cursor: default;
+}
+
+@media (max-width: 40rem) {
+  .site-header .main-nav {
+    order: 3;
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  .lang-menu {
+    margin-left: auto;
+  }
+}
