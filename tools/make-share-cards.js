@@ -9,13 +9,14 @@ const out = path.join(repo, 'assets');
 const photo = 'data:image/jpeg;base64,' + fs.readFileSync(path.join(repo, 'assets/hero-poster.jpg')).toString('base64');
 const logo = 'data:image/png;base64,' + fs.readFileSync(path.join(repo, 'assets/vimpeli-emblem.png')).toString('base64');
 
+// The second line on each card is from the city's own brochure, Pieni Vimpeli (vimpeli.fi).
 const cards = {
-  en: ['Welcome to Vimpeli.', 'Finnish baseball on an island. A lake made by a meteorite.'],
-  fi: ['Tervetuloa Vimpeliin.', 'Pesäpalloa saaressa. Meteoriitin synnyttämä järvi.'],
-  sv: ['Välkommen till Vimpeli.', 'Finsk boll på en ö. En sjö skapad av en meteorit.'],
-  de: ['Willkommen in Vimpeli.', 'Finnischer Baseball auf einer Insel. Ein See aus einem Meteoriten.'],
-  fr: ['Bienvenue à Vimpeli.', 'Du baseball finlandais sur une île. Un lac né d’une météorite.'],
-  ja: ['ヴィンペリへようこそ。', '島の上のフィンランド野球。<br>隕石が生んだ湖。'],
+  en: ['Welcome to Vimpeli.', 'Vimpeli has a lake that came from space.'],
+  fi: ['Tervetuloa Vimpeliin.', 'Vimpelissä on järvi, joka on tullut avaruudesta.'],
+  sv: ['Välkommen till Vimpeli.', 'I Vimpeli finns en sjö som har kommit från rymden.'],
+  de: ['Willkommen in Vimpeli.', 'In Vimpeli gibt es einen See, der aus dem Weltall kam.'],
+  fr: ['Bienvenue à Vimpeli.', 'À Vimpeli, il y a un lac venu de l’espace.'],
+  ja: ['ヴィンペリへようこそ。', 'ヴィンペリには、<br>宇宙からやってきた湖があります。'],
 };
 
 const html = (lang, [h, p]) => `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
