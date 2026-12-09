@@ -17,3 +17,7 @@ Replace the home page photo with an HTML5 video. Ron picked Option B from the mo
 ## Open items
 
 - Source real footage: pesäpallo at Saarikenttä, Lake Lappajärvi, and Vimpeli across the seasons.
+
+## Follow-up: shorter hero
+
+- Removed the intro sentence ("Come watch Finnish baseball on an island and explore Lake Lappajärvi, formed by a meteorite impact.") from the home page hero in all six languages. The hero now holds the headline and the Discover Vimpeli button. The sentence stays only in the page's search description.
