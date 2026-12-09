@@ -688,13 +688,15 @@ main > .hero {
 
 .journey[data-route="helsinki"] .route[data-route="helsinki"],
 .journey[data-route="tampere"] .route[data-route="tampere"],
-.journey[data-route="seinajoki"] .route[data-route="seinajoki"] {
+.journey[data-route="seinajoki"] .route[data-route="seinajoki"],
+.journey[data-route="vaasa"] .route[data-route="vaasa"] {
   opacity: 1;
 }
 
 .journey[data-route="helsinki"] .city[data-route="helsinki"],
 .journey[data-route="tampere"] .city[data-route="tampere"],
-.journey[data-route="seinajoki"] .city[data-route="seinajoki"] {
+.journey[data-route="seinajoki"] .city[data-route="seinajoki"],
+.journey[data-route="vaasa"] .city[data-route="vaasa"] {
   fill: var(--action);
 }
 

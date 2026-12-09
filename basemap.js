@@ -18,7 +18,8 @@
   var cities = {
     helsinki: { name: text("#tab-helsinki", "Helsinki"), at: [60.1699, 24.9384] },
     tampere: { name: text("#tab-tampere", "Tampere"), at: [61.4978, 23.761] },
-    seinajoki: { name: text("#tab-seinajoki", "Seinäjoki"), at: [62.7903, 22.8403] }
+    seinajoki: { name: text("#tab-seinajoki", "Seinäjoki"), at: [62.7903, 22.8403] },
+    vaasa: { name: text("#tab-vaasa", "Vaasa"), at: [63.096, 21.6158] }
   };
 
   var el = document.createElement("div");
