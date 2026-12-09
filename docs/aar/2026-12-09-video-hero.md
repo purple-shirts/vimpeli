@@ -17,4 +17,3 @@ Replace the home page photo with an HTML5 video. Ron picked Option B from the mo
 ## Open items
 
 - Source real footage: pesäpallo at Saarikenttä, Lake Lappajärvi, and Vimpeli across the seasons.
-EOF
