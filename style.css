@@ -1009,3 +1009,8 @@ main > .band {
     margin-left: auto;
   }
 }
+
+/* A place in the town walk with no extra sentence shows only its title */
+#place-text:empty {
+  display: none;
+}
