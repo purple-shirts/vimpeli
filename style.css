@@ -198,6 +198,22 @@ a:hover {
   background: var(--action-active);
 }
 
+/* Secondary button: for outside services and other choices next to a main action */
+.button.secondary {
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+
+.button.secondary:hover {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.button.secondary:active {
+  background: var(--border);
+}
+
 .link {
   font-weight: 600;
 }
@@ -686,6 +702,10 @@ main > .band {
   border-color: var(--ink);
   background: var(--ink);
   color: #ffffff;
+}
+
+.route-panel h3 {
+  margin-top: var(--space-4);
 }
 
 .distance {
