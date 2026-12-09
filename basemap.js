@@ -52,7 +52,19 @@
     });
   }
 
-  dot(true).addTo(map);
+  // Vimpeli is the house from the town walk on What to do
+  var house = L.divIcon({
+    className: "",
+    html: '<svg viewBox="-4 -28 93 94" width="34" height="34" aria-hidden="true">' +
+      '<g stroke="#ffffff" stroke-width="5" stroke-linejoin="round">' +
+      '<path d="M0 0L45 -24L85 -2L40 23Z" fill="#003359" /><path d="M0 0L40 23V62L0 39Z" fill="#b31200" />' +
+      '<path d="M40 23L85 -2V37L40 62Z" fill="#8d1007" /></g>' +
+      '<path d="M0 0L45 -24L85 -2L40 23Z" fill="#003359" /><path d="M0 0L40 23V62L0 39Z" fill="#b31200" />' +
+      '<path d="M40 23L85 -2V37L40 62Z" fill="#8d1007" /><path d="M11 16L26 24V38L11 30Z" fill="#ffffff" /></svg>',
+    iconSize: [34, 34],
+    iconAnchor: [17, 26]
+  });
+  L.marker(home, { icon: house, keyboard: false }).addTo(map);
   L.marker(home, { icon: pin(homeName), keyboard: false }).addTo(map);
 
   Object.keys(cities).forEach(function (key) {

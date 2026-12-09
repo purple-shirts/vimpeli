@@ -609,12 +609,6 @@ main > .band {
   stroke-width: 2;
 }
 
-.route-map .home {
-  fill: var(--action);
-  stroke: #ffffff;
-  stroke-width: 2.5;
-}
-
 .route-map .city-name,
 .route-map .home-name {
   fill: var(--ink);

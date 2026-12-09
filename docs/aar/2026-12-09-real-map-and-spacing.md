@@ -21,3 +21,7 @@ Date: December 9, 2026
 ## Open items
 
 - Same as before: translation review, placing four photos, municipal approval, and installing the Claude GitHub app on purple-shirts so these commits can be pushed.
+
+## Follow-up: Vimpeli marker
+
+- Replaced the red dot for Vimpeli with the house from the town walk (navy roof, red walls, white window), on both the Natural Earth map and the live OpenStreetMap map. The house has a white outline so it stands out from the map.
