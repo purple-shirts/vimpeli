@@ -39,13 +39,14 @@
 
     <main id="main">
       <section class="hero">
-        <img class="hero-photo" src="../assets/landscapevimpeli.webp" alt="Vue aérienne du lac Lappajärvi, de ses îles boisées et de ses rives verdoyantes" width="1920" height="1920" fetchpriority="high" />
+        <div class="hero-media">
+          <video class="hero-video" src="../assets/hero.mp4" poster="../assets/hero-poster.jpg" muted loop playsinline preload="metadata" aria-label="Le lac Lappajärvi en été, un match de pesäpallo à Saarikenttä et une maison rouge au bord d’une route enneigée"></video>
+          <button type="button" class="video-toggle" data-pause="Mettre la vidéo en pause" data-play="Lire la vidéo" aria-label="Mettre la vidéo en pause"></button>
+        </div>
         <div class="hero-text">
           <h1><span lang="fi">Tervetuloa.</span> Bienvenue à Vimpeli.</h1>
           <p>Venez voir du baseball finlandais sur une île et découvrez le lac Lappajärvi, né de l’impact d’une météorite.</p>
-          <p class="actions">
-            <a class="button" href="what-to-do.html">Découvrir Vimpeli</a>
-          </p>
+          <p class="actions"><a class="button" href="what-to-do.html">Découvrir Vimpeli</a></p>
         </div>
       </section>
 

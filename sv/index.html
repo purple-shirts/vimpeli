@@ -39,13 +39,14 @@
 
     <main id="main">
       <section class="hero">
-        <img class="hero-photo" src="../assets/landscapevimpeli.webp" alt="Flygbild över Lappajärvi med skogklädda öar och gröna stränder" width="1920" height="1920" fetchpriority="high" />
+        <div class="hero-media">
+          <video class="hero-video" src="../assets/hero.mp4" poster="../assets/hero-poster.jpg" muted loop playsinline preload="metadata" aria-label="Lappajärvi på sommaren, en match i finsk boll på Saarikenttä och ett rött hus vid en snöig väg"></video>
+          <button type="button" class="video-toggle" data-pause="Pausa videon" data-play="Spela videon" aria-label="Pausa videon"></button>
+        </div>
         <div class="hero-text">
           <h1><span lang="fi">Tervetuloa.</span> Välkommen till Vimpeli.</h1>
           <p>Kom och se finsk boll på en ö och upptäck sjön Lappajärvi, som bildades av ett meteoritnedslag.</p>
-          <p class="actions">
-            <a class="button" href="what-to-do.html">Upptäck Vimpeli</a>
-          </p>
+          <p class="actions"><a class="button" href="what-to-do.html">Upptäck Vimpeli</a></p>
         </div>
       </section>
 

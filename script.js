@@ -232,3 +232,36 @@
     }
   });
 })();
+
+/* ---------- Home page video ---------- */
+
+(function () {
+  var video = document.querySelector(".hero-video");
+  var btn = document.querySelector(".video-toggle");
+  if (!video || !btn) return;
+
+  var PAUSE = '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" /><rect x="9.5" y="2" width="3.5" height="12" /></svg>';
+  var PLAY = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2L14 8L4 14Z" /></svg>';
+
+  // The button's labels come from the page, so each language sets its own
+  function show(playing) {
+    btn.innerHTML = playing ? PAUSE : PLAY;
+    btn.setAttribute("aria-label", playing ? btn.dataset.pause : btn.dataset.play);
+  }
+
+  btn.addEventListener("click", function () {
+    if (video.paused) {
+      video.play().catch(function () {});
+    } else {
+      video.pause();
+    }
+  });
+  video.addEventListener("play", function () { show(true); });
+  video.addEventListener("pause", function () { show(false); });
+
+  // People who have asked their device for less motion see the still frame until they press play
+  show(false);
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    video.play().catch(function () {});
+  }
+})();

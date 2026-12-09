@@ -28,3 +28,9 @@ Save it in `assets/` as a `.webp` file no wider than 1,800 pixels. Add the photo
 ## Adding a language
 
 Copy one of the language folders, rename it with the two-letter language code, and translate the text. Then add the new language to the language menu (`<details class="lang-menu">`) and the `hreflang` links at the top of every page.
+
+## Changing the home page video
+
+The home page plays `assets/hero.mp4` on a loop, with `assets/hero-poster.jpg` as the still that shows while it loads and for people who turn off motion on their device. To change it, upload new files with the same two names. Keep the video muted, about 10 to 20 seconds long, at most 1920 by 1080 pixels, and under about 5 MB, and save it as MP4 (H.264). Keep the lower part of the frame calm, since the headline sits on it. Add the videographer to the footer credits.
+
+The current video is a placeholder made from the site's lake, pesäpallo, and winter photos.

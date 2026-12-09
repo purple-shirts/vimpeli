@@ -39,13 +39,14 @@
 
     <main id="main">
       <section class="hero">
-        <img class="hero-photo" src="../assets/landscapevimpeli.webp" alt="Ilmakuva Lappajärvestä, metsäisistä saarista ja vihreästä rannasta" width="1920" height="1920" fetchpriority="high" />
+        <div class="hero-media">
+          <video class="hero-video" src="../assets/hero.mp4" poster="../assets/hero-poster.jpg" muted loop playsinline preload="metadata" aria-label="Lappajärvi kesällä, pesäpallo-ottelu Saarikentällä ja punainen talo lumisen tien varrella"></video>
+          <button type="button" class="video-toggle" data-pause="Pysäytä video" data-play="Toista video" aria-label="Pysäytä video"></button>
+        </div>
         <div class="hero-text">
           <h1>Tervetuloa Vimpeliin.</h1>
           <p>Tule katsomaan pesäpalloa saaressa ja tutustu Lappajärveen, joka syntyi meteoriitin törmäyksestä.</p>
-          <p class="actions">
-            <a class="button" href="what-to-do.html">Tutustu Vimpeliin</a>
-          </p>
+          <p class="actions"><a class="button" href="what-to-do.html">Tutustu Vimpeliin</a></p>
         </div>
       </section>
 
