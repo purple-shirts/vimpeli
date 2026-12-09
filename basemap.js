@@ -65,7 +65,7 @@
     });
   });
 
-  var line = L.polyline([], { color: "#b31200", weight: 4 }).addTo(map);
+  var line = L.polyline([], { color: "#b31200", weight: 3, dashArray: "6 6" }).addTo(map);
 
   function showRoute(key) {
     var city = cities[key];

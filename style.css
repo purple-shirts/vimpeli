@@ -51,9 +51,21 @@
   --size-fine: var(--type-3xs); /* footer credits */
   --measure: 68ex; /* USWDS measure token 4 */
 
-  /* Space */
-  --gap: 1.5rem;
-  --section: clamp(4rem, 3rem + 4vw, 7rem);
+  /* Space
+     USWDS spacing units on an 8px grid. Use these for every gap, margin
+     and padding between blocks. */
+  --space-05: 0.25rem; /* 4px */
+  --space-1: 0.5rem; /* 8px */
+  --space-105: 0.75rem; /* 12px */
+  --space-2: 1rem; /* 16px */
+  --space-3: 1.5rem; /* 24px */
+  --space-4: 2rem; /* 32px */
+  --space-5: 2.5rem; /* 40px */
+  --space-6: 3rem; /* 48px */
+  --space-8: 4rem; /* 64px */
+
+  --gap: var(--space-3); /* page side padding */
+  --section: clamp(var(--space-5), 1.5rem + 2.5vw, var(--space-8)); /* between sections */
   --width: 72rem;
   --radius: 6px;
 }
@@ -159,15 +171,15 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 1rem 1.5rem;
-  margin-top: 1.5rem;
+  gap: var(--space-2) var(--space-3);
+  margin-top: var(--space-3);
 }
 
 .button {
   display: inline-flex;
   align-items: center;
   min-height: 3rem;
-  padding: 0.7rem 1.4rem;
+  padding: var(--space-105) var(--space-3);
   border: 0;
   border-radius: var(--radius);
   background: var(--action);
@@ -197,7 +209,7 @@ a:hover {
 }
 
 .link-list li + li {
-  margin-top: 0.4rem;
+  margin-top: var(--space-1);
 }
 
 /* ---------- Header and footer ---------- */
@@ -206,7 +218,7 @@ a:hover {
   position: absolute;
   left: 1rem;
   top: -4rem;
-  padding: 0.6rem 1rem;
+  padding: 0.6rem var(--space-2);
   background: var(--ink);
   color: #ffffff;
   z-index: 10;
@@ -225,10 +237,10 @@ a:hover {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem 2rem;
+  gap: var(--space-2) var(--space-3);
   max-width: var(--width);
   margin: 0 auto;
-  padding: 1.25rem var(--gap);
+  padding: var(--space-2) var(--gap);
 }
 
 .wordmark {
@@ -246,11 +258,11 @@ a:hover {
   display: flex;
   margin-left: auto;
   flex-wrap: wrap;
-  gap: 0.25rem 1.75rem;
+  gap: var(--space-05) var(--space-3);
 }
 
 .site-header .main-nav a {
-  padding: 0.5rem 0;
+  padding: var(--space-1) 0;
   color: var(--ink);
   font-weight: 500;
   text-decoration: none;
@@ -265,7 +277,7 @@ a:hover {
 
 .site-footer {
   margin-top: var(--section);
-  padding: 3rem var(--gap) 2.5rem;
+  padding: var(--space-4) var(--gap) var(--space-4);
   background: var(--ink);
   color: #dbe6ec;
 }
@@ -292,8 +304,8 @@ a:hover {
 .site-footer nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 2rem;
-  margin: 1.5rem auto;
+  gap: var(--space-1) var(--space-3);
+  margin: var(--space-3) auto;
   font-size: var(--size-small);
 }
 
@@ -311,9 +323,9 @@ a:hover {
 .lang-menu summary {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: var(--space-1);
   min-height: 2.5rem;
-  padding: 0.35rem 0.75rem;
+  padding: 0.35rem var(--space-105);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   color: var(--ink);
@@ -346,7 +358,7 @@ a:hover {
   z-index: 20;
   min-width: 11rem;
   margin: 0;
-  padding: 0.35rem 0;
+  padding: var(--space-1) 0;
   list-style: none;
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -356,8 +368,8 @@ a:hover {
 
 .lang-menu a {
   display: flex;
-  gap: 0.75rem;
-  padding: 0.5rem 1rem;
+  gap: var(--space-105);
+  padding: var(--space-1) var(--space-2);
   color: var(--ink);
   text-decoration: none;
 }
@@ -391,7 +403,7 @@ main > section {
 }
 
 main > section:first-child {
-  margin-top: 1rem;
+  margin-top: var(--space-2);
 }
 
 /* A full-width tinted band */
@@ -405,14 +417,14 @@ main > .band {
 .split,
 .page-head {
   display: grid;
-  gap: 2.5rem;
+  gap: var(--space-4);
   align-items: center;
 }
 
 .split img,
 .page-head img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
   border-radius: var(--radius);
 }
@@ -421,7 +433,7 @@ main > .band {
   .split,
   .page-head {
     grid-template-columns: 1fr 1fr;
-    gap: 4rem;
+    gap: var(--space-6);
   }
 }
 
@@ -429,7 +441,7 @@ main > .band {
 
 .hero {
   display: grid;
-  gap: 2rem;
+  gap: var(--space-3);
   align-items: center;
 }
 
@@ -453,7 +465,7 @@ main > .band {
 @media (min-width: 60rem) {
   .hero {
     grid-template-columns: 5fr 6fr;
-    gap: 4rem;
+    gap: var(--space-6);
   }
 
   .hero-text {
@@ -473,7 +485,7 @@ main > .band {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
   gap: var(--gap);
-  margin-top: 2rem;
+  margin-top: var(--space-3);
 }
 
 .reel {
@@ -487,7 +499,7 @@ main > .band {
 }
 
 .reel figcaption {
-  margin-top: 0.5rem;
+  margin-top: var(--space-1);
   font-size: var(--size-small);
 }
 
@@ -495,64 +507,121 @@ main > .band {
 
 .journey {
   display: grid;
-  gap: 2.5rem;
+  gap: var(--space-4);
 }
 
 @media (min-width: 56rem) {
   .journey {
     grid-template-columns: 5fr 6fr;
-    gap: 4rem;
+    gap: var(--space-6);
     align-items: start;
   }
 }
 
 .journey-map {
-  min-height: 24rem;
-  padding: 1rem;
   border-radius: var(--radius);
-  background: var(--surface);
+  background: #aad3df;
   overflow: hidden;
 }
 
 .journey-map .leaflet-container {
-  height: 32rem;
+  height: 34rem;
   font: inherit;
 }
 
-/* The drawn map, shown when the live map cannot load */
+/* The printed map of Finland, shown when the live map cannot load.
+   Drawn from Natural Earth data, in OpenStreetMap's colours. */
 .route-map {
   width: 100%;
   height: auto;
 }
 
+.route-map .sea,
+.route-map .lake {
+  fill: #aad3df;
+}
+
 .route-map .land {
-  fill: #ffffff;
-  stroke: var(--border);
+  fill: #f2efe9;
+  stroke: #c9c2b6;
+  stroke-width: 0.5;
+}
+
+.route-map .border {
+  fill: none;
+  stroke: #9e8fb8;
+  stroke-width: 1;
+  stroke-dasharray: 4 3;
+}
+
+.route-map .rail {
+  fill: none;
+  stroke: #8a8a8a;
+  stroke-width: 0.8;
+  stroke-dasharray: 3 2;
+}
+
+.route-map .road {
+  fill: none;
+  stroke: #f2cf98;
   stroke-width: 1;
 }
 
+.route-map .highway {
+  fill: none;
+  stroke: #e892a2;
+  stroke-width: 1.6;
+}
+
+.route-map .town {
+  fill: #5b6b75;
+}
+
+.route-map .town-name {
+  fill: #3d4a52;
+  font: 500 var(--type-3xs) var(--font-body);
+}
+
+.route-map .water-name {
+  fill: #2f6f8b;
+  font: italic 500 var(--type-3xs) var(--font-body);
+  letter-spacing: 0.04em;
+}
+
 .route-map .country {
-  fill: var(--muted);
-  font: 500 var(--type-2xs) var(--font-body);
+  fill: #6b5f80;
+  font: 600 var(--type-3xs) var(--font-body);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
 }
 
 .route-map .route {
-  fill: none;
   stroke: var(--action);
-  stroke-width: 4;
+  stroke-width: 3;
+  stroke-dasharray: 6 5;
   stroke-linecap: round;
-  stroke-linejoin: round;
   opacity: 0;
 }
 
 .route-map .city {
   fill: var(--ink);
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.route-map .home {
+  fill: var(--action);
+  stroke: #ffffff;
+  stroke-width: 2.5;
 }
 
 .route-map .city-name,
 .route-map .home-name {
   fill: var(--ink);
-  font: 600 var(--type-2xs) var(--font-body);
+  font: 700 var(--type-2xs) var(--font-body);
+  paint-order: stroke;
+  stroke: #ffffff;
+  stroke-width: 3px;
 }
 
 .journey[data-route="helsinki"] .route[data-route="helsinki"],
@@ -585,7 +654,7 @@ main > .band {
 }
 
 .map-label {
-  padding: 0.15rem 0.5rem;
+  padding: 0.15rem var(--space-1);
   border-radius: 3px;
   background: #ffffff;
   color: var(--ink);
@@ -600,13 +669,13 @@ main > .band {
 .tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 1.75rem;
+  gap: var(--space-1);
+  margin-bottom: var(--space-3);
 }
 
 .tabs button {
   min-height: 2.75rem;
-  padding: 0.5rem 1.1rem;
+  padding: var(--space-1) 1.1rem;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: #ffffff;
@@ -630,14 +699,14 @@ main > .band {
 }
 
 .options {
-  margin: 0 0 1.5rem;
+  margin: 0 0 var(--space-3);
 }
 
 .options div {
   display: grid;
   grid-template-columns: 9rem 1fr;
-  gap: 1rem;
-  padding: 0.75rem 0;
+  gap: var(--space-2);
+  padding: var(--space-105) 0;
   border-top: 1px solid var(--border);
 }
 
@@ -653,8 +722,8 @@ main > .band {
 /* ---------- What to do: the town walk ---------- */
 
 .town {
-  margin-top: 2rem;
-  padding: clamp(1rem, 3vw, 2rem);
+  margin-top: var(--space-3);
+  padding: clamp(var(--space-2), 3vw, var(--space-4));
   border-radius: var(--radius);
   background: var(--surface);
 }
@@ -664,7 +733,7 @@ main > .band {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
-  gap: 0.5rem 2rem;
+  gap: var(--space-1) var(--space-3);
 }
 
 .town-head h2 {
@@ -679,15 +748,15 @@ main > .band {
 
 .town-stage {
   display: grid;
-  gap: 1.5rem;
+  gap: var(--space-3);
   align-items: center;
-  margin-top: 1rem;
+  margin-top: var(--space-2);
 }
 
 @media (min-width: 56rem) {
   .town-stage {
     grid-template-columns: 3fr 2fr;
-    gap: 2.5rem;
+    gap: var(--space-4);
   }
 }
 
@@ -732,21 +801,21 @@ main > .band {
 }
 
 .town-place h3 {
-  margin-bottom: 0.25rem;
+  margin-bottom: var(--space-05);
 }
 
 #place-title {
   font-weight: 700;
   color: var(--ink);
-  margin-bottom: 0.25rem;
+  margin-bottom: var(--space-05);
 }
 
 .town-controls {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 1rem 1.5rem;
-  margin-top: 1.5rem;
+  gap: var(--space-2) var(--space-3);
+  margin-top: var(--space-3);
 }
 
 .town-controls p {
@@ -757,7 +826,7 @@ main > .band {
 
 .pad {
   display: flex;
-  gap: 0.35rem;
+  gap: var(--space-1);
 }
 
 .pad button {
@@ -774,15 +843,15 @@ main > .band {
 .town-places {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 1.5rem 0 0;
+  gap: var(--space-1);
+  margin: var(--space-3) 0 0;
   padding: 0;
   list-style: none;
 }
 
 .town-places button {
   min-height: 2.75rem;
-  padding: 0.4rem 1rem;
+  padding: 0.4rem var(--space-2);
   border: 1px solid var(--border);
   border-radius: 999px;
   background: #ffffff;
@@ -801,14 +870,14 @@ main > .band {
 
 .festival {
   display: grid;
-  gap: 2.5rem;
+  gap: var(--space-4);
   align-items: center;
 }
 
 .festival-photos {
   display: grid;
   grid-template-columns: 3fr 2fr;
-  gap: 0.75rem;
+  gap: var(--space-105);
 }
 
 .festival-photos img {
@@ -822,15 +891,15 @@ main > .band {
 @media (min-width: 52rem) {
   .festival {
     grid-template-columns: 1fr 1fr;
-    gap: 4rem;
+    gap: var(--space-6);
   }
 }
 
 .things {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
-  gap: 3rem var(--gap);
-  margin-top: 2rem;
+  gap: var(--space-4) var(--gap);
+  margin-top: var(--space-3);
 }
 
 .things img {
@@ -838,26 +907,26 @@ main > .band {
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: var(--radius);
-  margin-bottom: 1rem;
+  margin-bottom: var(--space-2);
 }
 
 .things .actions {
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.4rem;
+  gap: var(--space-1);
   margin-top: 0;
 }
 
 .practical {
   display: grid;
-  gap: 2rem;
-  margin-top: 3rem;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
 }
 
 @media (min-width: 52rem) {
   .practical {
     grid-template-columns: 3fr 2fr;
-    gap: 4rem;
+    gap: var(--space-6);
     align-items: start;
   }
 }
@@ -888,7 +957,7 @@ main > .band {
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: var(--radius);
-  margin-bottom: 0.5rem;
+  margin-bottom: var(--space-1);
 }
 
 @media (max-width: 34rem) {
@@ -898,7 +967,7 @@ main > .band {
 
   .options div {
     grid-template-columns: 1fr;
-    gap: 0.15rem;
+    gap: var(--space-05);
   }
 }
 
